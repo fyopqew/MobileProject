@@ -1,0 +1,171 @@
+* {
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+@media screen and (max-width: 991px) {
+  body {
+    flex-direction: column;
+  }
+}
+
+.sidebar {
+  width: 280px;
+  background-color: #f6f6f6;
+  padding-top: 20px;
+  flex-shrink: 0;
+}
+.sidebar-item {
+  padding: 12px 25px;
+  font-size: 16px;
+  border-bottom: 1px solid #e5e5e5;
+  cursor: pointer;
+}
+.sidebar-item:first-child {
+  border-top: 1px solid #e5e5e5;
+}
+@media screen and (max-width: 991px) {
+  .sidebar {
+    width: 100%;
+    order: 2;
+    display: flex;
+    justify-content: space-around;
+    padding-top: 0;
+    border-top: 1px solid #e5e5e5;
+  }
+  .sidebar-item {
+    border: none;
+    flex-grow: 1;
+    text-align: center;
+    padding: 15px 5px;
+  }
+  .sidebar-item:first-child {
+    border: none;
+  }
+}
+
+.main-content {
+  flex-grow: 1;
+  padding: 25px 40px;
+}
+@media screen and (max-width: 767px) {
+  .main-content {
+    padding: 20px;
+  }
+}
+
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.main-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0;
+}
+@media screen and (max-width: 767px) {
+  .main-title {
+    font-size: 28px;
+  }
+}
+
+.options-icon {
+  width: 32px;
+  height: 32px;
+  border: 1.5px solid #d1d1d6;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  cursor: pointer;
+  color: #8e8e93;
+}
+
+.search-input {
+  width: 100%;
+  padding: 12px 20px;
+  margin-bottom: 30px;
+  border: none;
+  background-color: #f0f0f0;
+  border-radius: 10px;
+  font-size: 16px;
+}
+.search-input::placeholder {
+  color: #a0a0a0;
+}
+.search-input:focus {
+  outline: 2px solid #d1c4e9;
+}
+
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.note-card {
+  background-color: #d1c4e9;
+  color: white;
+  padding: 20px;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.note-card h3 {
+  margin: 0 0 10px 0;
+  font-size: 18px;
+}
+.note-card p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+  font-weight: 300;
+}
+.note-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+.note-card .slider-container {
+  margin-bottom: 40px;
+}
+.note-card .section-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0 0 15px 0;
+  color: #333;
+}
+.note-card .my-slider {
+  --swiper-navigation-color: #ffffff;
+  --swiper-pagination-color: #d1c4e9;
+}
+.note-card .my-slider .swiper-button-prev,
+.note-card .my-slider .swiper-button-next {
+  background-color: rgba(0, 0, 0, 0.2);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+.note-card .my-slider .swiper-button-prev::after,
+.note-card .my-slider .swiper-button-next::after {
+  font-size: 18px;
+}
+.note-card .my-slider .swiper-slide {
+  height: auto;
+  display: flex;
+}
+.note-card .my-slider .note-card {
+  width: 100%;
+  align-self: stretch;
+}
+
+/*# sourceMappingURL=style.css.map */

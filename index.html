@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Заметки</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+  <link rel="stylesheet" href="style.css">
+</head>
+</head>
+<body>
+
+  <aside class="sidebar">
+    <div class="sidebar-item">Сортировка</div>
+    <div class="sidebar-item">Выбрать</div>
+    <div class="sidebar-item">Показать</div>
+    <div class="sidebar-item">Новая заметка</div>
+  </aside>
+
+  <main class="main-content">
+    <header class="main-header">
+      <h1 class="main-title">Заметки</h1>
+      <div class="options-icon">
+        <span>&hellip;</span>
+      </div>
+    </header>
+
+    <div class="search-wrapper">
+        <input type="text" class="search-input" placeholder="Поиск">
+    </div>
+    <section class="slider-container">
+  <h2 class="section-title">Закрепленные заметки</h2>
+
+  <div class="swiper my-slider">
+    <div class="swiper-wrapper">
+      
+      <div class="swiper-slide">
+        <div class="note-card">
+          <h3>📌 What is a Logo?</h3>
+          <p>This question probably conjures up vivid images of a famous swoosh or an apple with a bite taken out of it...</p>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="note-card">
+          <h3>📌 List of groceries</h3>
+          <p>-Tomatoes<br>-Insecticide<br>-Eggs<br>-Shower gel<br>-MiFi<br>-Kickers</p>
+        </div>
+      </div>
+      
+      <div class="swiper-slide">
+         <div class="note-card">
+          <h3>📌 Idea</h3>
+          <p>Create screens for note app before friday.</p>
+        </div>
+      </div>
+      
+       <div class="swiper-slide">
+        <div class="note-card">
+          <h3>📌 Language cheat</h3>
+          <p>Spanish — hola, adiós, gracias...</p>
+        </div>
+      </div>
+
+<div class="swiper-slide">
+  <div class="note-card">
+    <h3>What is a Logo?</h3>
+    <p>This question probably conjures up vivid images of a famous swoosh or an apple with a bite taken out of it...</p>
+  </div>
+</div>
+
+    </div>
+    
+    <div class="swiper-pagination"></div>
+
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-button-next"></div>
+  </div>
+</section>
+
+    <section class="notes-grid">
+      <div class="note-card">
+        <h3>What is a Logo?</h3>
+        <p>This question probably conjures up vivid images of a famous swoosh or an apple with a bite taken out of it. After all, we all know what a logo is.</p>
+      </div>
+      <div class="note-card">
+        <h3>Big Pimpin</h3>
+        <p>Nigga, it's the big Southern rap impresario. Coming straight up out the black barrio. Makes a mill' up off a sorry ho. Then sit back and peep my scenario.</p>
+      </div>
+       <div class="note-card">
+        <h3>What is a Logo?</h3>
+        <p>This question probably conjures up vivid images of a famous swoosh or an apple with a bite taken out of it. After all, we all know what a logo is.</p>
+      </div>
+      <div class="note-card">
+        <h3>Big Pimpin</h3>
+        <p>Nigga, it's the big Southern rap impresario. Coming straight up out the black barrio. Makes a mill' up off a sorry ho. Then sit back and peep my scenario.</p>
+      </div>
+
+      <div class="note-card">
+        <h3>Thoughts</h3>
+        <p>For all we know, We might not see tomorrow. All we have is today and nothing more.</p>
+      </div>
+      <div class="note-card">
+        <h3>Idea</h3>
+        <p>Create screens for note app before friday.</p>
+      </div>
+      <div class="note-card">
+        <h3>Thoughts</h3>
+        <p>For all we know, We might not see tomorrow. All we have is today and nothing more.</p>
+      </div>
+       <div class="note-card">
+        <h3>Idea</h3>
+        <p>Create screens for note app before friday.</p>
+      </div>
+
+       <div class="note-card">
+        <h3>In My Mind</h3>
+        <p>Sometimes I randomly like to take notes when I'm in my mind...</p>
+      </div>
+      <div class="note-card">
+        <h3>List of groceries</h3>
+        <p>-Tomatoes<br>-Insecticide<br>-Eggs<br>-Shower gel<br>-MiFi<br>-Kickers</p>
+      </div>
+       <div class="note-card">
+        <h3>In My Mind</h3>
+        <p>Sometimes I randomly like to take notes when I'm in my mind...</p>
+      </div>
+       <div class="note-card">
+        <h3>List of groceries</h3>
+        <p>-Tomatoes<br>-Insecticide<br>-Eggs<br>-Shower gel<br>-MiFi<br>-Kickers</p>
+      </div>
+
+    </section>
+  </main>
+
+ <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <script>
+    document.querySelectorAll('.note-card').forEach(card => {
+      card.addEventListener('click', () => {
+        window.location.href = 'note.html';
+      });
+    });
+
+const swiper = new Swiper('.my-slider', {
+  slidesPerView: 1,
+  
+  loop: true,
+
+  spaceBetween: 30,
+
+  pagination: {
+    el: '.swiper-pagination',
+    clickable: true,
+  },
+
+  navigation: {
+    nextEl: '.swiper-button-next',
+    prevEl: '.swiper-button-prev',
+  },
+});
+  </script>
+
+</body>
+</html>
